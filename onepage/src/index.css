@@ -1,7 +1,39 @@
-
-
-body {
-  background-color: #ffffff;
-}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 
   
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  background-color: rgb(54, 52, 52);
+  flex-direction: column; 
+}
+
+.card {
+ background-color:rgb(255, 0, 0);
+ border-radius: 10px;
+ padding:20px;
+ margin:20px;
+ 
+}
+
+.navbar {
+
+  background-color: rgb(255, 0, 0);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  margin: 20px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  list-style: none;
+}

@@ -1,14 +1,17 @@
 import React from 'react'
+import Card from './components/Card.jsx'
+import Navbar from './components/Navbar.jsx'
 
 const App = () => {
   return (
     <div>
-      <h1>Welcome to My React App</h1>
-      <h2>This is a simple one-page application built with React. </h2>
+     
+     <Navbar />
+     <Card />
+
+
     </div>
   )
 }
 
-export default App
-
- 
+export default App 
