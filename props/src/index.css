@@ -1,0 +1,40 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  ;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: #2e2e2e;
+  color: #fff;
+  text-align: center;
+}
+
+
+.parent {
+  display: flex;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 100%;
+  font-weight: bold;
+}
+
+.container {
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #fff;
+  width: 400px;
+  background-color: #3e3e3e;
+}
+
+.container button {
+  padding : 10px 20px;
+  background-color: #fff;
+  color:black;
+  border-radius: 5px;
+}
