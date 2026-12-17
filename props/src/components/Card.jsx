@@ -6,6 +6,7 @@ const Card = (props) => {
   return (
     <div>
       <div className="container">
+              <img src={props.img} alt=""/>
               <h1>{props.user}, {props.age}</h1>
               <p>My name is Nihal Ughade. I am a Frontend Developer. I have been working in this field for 2 years. I have experience in React, JavaScript, HTML, CSS, and other frontend technologies.</p>
               
