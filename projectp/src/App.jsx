@@ -1,35 +1,16 @@
 import React from 'react'
-
-
+import Card from './components/Card'
 const App = () => {
   return (
-    <div className='aim'>
-      <div className="card">
-        <div className="top">
-          <img src="https://static.vecteezy.com/system/resources/thumbnails/019/766/223/small_2x/amazon-logo-amazon-icon-transparent-free-png.png" alt="" />
-          <button>save</button>
-        </div>
-        <div className="center">
-             <h3>Amazon <span>2 days ago</span></h3>
-             <h2>Senior Developer</h2>
-        </div>
-        <div>
-          <h4>part-time</h4>
-          <h4>Senior Level</h4>
-        </div>
-        <div className="bottom">
-            <div>
-                 <h3>$80/hour</h3>
-                 <p>Mumbai, India</p>
-            </div>
-            <button>Apply Now</button>
-        </div>
-      </div>
+     <div className='aim'>
+    
+    <Card />
+    <Card />
+    
+
+
     </div>
   )
 }
 
 export default App
-
-
-
