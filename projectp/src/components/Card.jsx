@@ -1,6 +1,10 @@
 import React from 'react'
 
-const Card = () => {
+const Card = (props) => {
+
+
+console.log(props.name);
+
   return (
     
   <div className="card">
@@ -11,8 +15,8 @@ const Card = () => {
           <button>save</button>
         </div>
         <div className="center">
-             <h3>Amazon <span>2 days ago</span></h3>
-             <h2>Senior Developer</h2>
+             <h3>{props.name}<span>2 days ago</span></h3>
+             <h2>{props.post}</h2>
           <div className='tag'>
           <h4>part-time</h4>
           <h4>Senior Level</h4>
@@ -29,8 +33,10 @@ const Card = () => {
         </div>
       </div>
    
+    
   )
 }
+
 
 export default Card
 

@@ -5,18 +5,19 @@
 }
 
 html,body{
-  height: 100px;
-  width: 100px;
+  min-height: 100%;
+  width: 100%;
   background-color: black;
   color: white;
 
 }
 
 .aim{
-  height: 100px;
-  width: 100px;
+  min-height: 100%;
+  width: 100%;
   padding: 20px;
   display: flex;
+  flex-wrap: wrap;
   gap: 30px;
 }
 
@@ -36,10 +37,8 @@ html,body{
 img{
   height: 50px;
   width: 50px;
- 
-
 }
-
+ 
 .card .top{
  display: flex;
  align-items: center;
